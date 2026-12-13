@@ -1,0 +1,14 @@
+﻿frontend/node_modules/
+frontend/.next/
+reporting-system/
+venv/
+.venv/
+runtime/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+backend/data/employees.db
+employees.db
+.env
+backend/.env

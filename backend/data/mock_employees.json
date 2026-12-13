@@ -1,0 +1,283 @@
+{
+  "report_title": "Daily Report — Customer Support Center",
+  "report_date_label": "Friday, November 20, 2026",
+  "generated_at": "2026-11-20 23:59",
+  "documented_calls": 1451,
+  "documented_change_percent": 19.3,
+  "completed_rate": 95.4,
+  "peak_hour": "09:00",
+  "peak_hour_calls": 156,
+  "after_5pm_rate": 22.8,
+  "unrecorded_status_count": 96,
+  "call_reasons": [
+    {
+      "rank": 1,
+      "reason": "Cards, Ledgers & Data",
+      "count": 348,
+      "percentage": 24.0
+    },
+    {
+      "rank": 2,
+      "reason": "Family Members",
+      "count": 275,
+      "percentage": 19.0
+    },
+    {
+      "rank": 3,
+      "reason": "General Inquiries",
+      "count": 262,
+      "percentage": 18.0
+    },
+    {
+      "rank": 4,
+      "reason": "App & Registration",
+      "count": 166,
+      "percentage": 11.0
+    },
+    {
+      "rank": 5,
+      "reason": "Retirees",
+      "count": 117,
+      "percentage": 8.0
+    }
+  ],
+  "employees": [
+    {
+      "id": "emp_tl",
+      "name": "Jafar Saad",
+      "channel": "phone",
+      "total_calls": 147,
+      "incomplete_calls": 1
+    },
+    {
+      "id": "emp_01",
+      "name": "Mustafa Abdulrazzaq",
+      "channel": "phone",
+      "total_calls": 145,
+      "incomplete_calls": 20
+    },
+    {
+      "id": "emp_02",
+      "name": "Tabarak Mohammed",
+      "channel": "phone",
+      "total_calls": 137,
+      "incomplete_calls": 7
+    },
+    {
+      "id": "emp_03",
+      "name": "Mariam Haider Abbas",
+      "channel": "phone",
+      "total_calls": 133,
+      "incomplete_calls": 1
+    },
+    {
+      "id": "emp_04",
+      "name": "Aya Safaa",
+      "channel": "phone",
+      "total_calls": 129,
+      "incomplete_calls": 2
+    },
+    {
+      "id": "emp_05",
+      "name": "Duha Abdulqader",
+      "channel": "phone",
+      "total_calls": 115,
+      "incomplete_calls": 4
+    },
+    {
+      "id": "emp_06",
+      "name": "Mariam Hussam",
+      "channel": "phone",
+      "total_calls": 111,
+      "incomplete_calls": 5
+    },
+    {
+      "id": "emp_07",
+      "name": "Ali Amer",
+      "channel": "phone",
+      "total_calls": 104,
+      "incomplete_calls": 5
+    },
+    {
+      "id": "emp_08",
+      "name": "Mariam Haider",
+      "channel": "phone",
+      "total_calls": 104,
+      "incomplete_calls": 3
+    },
+    {
+      "id": "emp_09",
+      "name": "Khulood Hisham",
+      "channel": "phone",
+      "total_calls": 99,
+      "incomplete_calls": 10
+    },
+    {
+      "id": "emp_10",
+      "name": "Samir Waleed",
+      "channel": "phone",
+      "total_calls": 97,
+      "incomplete_calls": 4
+    },
+    {
+      "id": "emp_11",
+      "name": "Najat Bashar",
+      "channel": "phone",
+      "total_calls": 96,
+      "incomplete_calls": 4
+    },
+    {
+      "id": "emp_12",
+      "name": "Abdulrahman",
+      "channel": "phone",
+      "total_calls": 32,
+      "incomplete_calls": 1
+    }
+  ],
+  "other_channel_employees": [
+    {
+      "id": "emp_14",
+      "name": "Farooq Fuad",
+      "channel": "whatsapp",
+      "total_calls": null,
+      "incomplete_calls": 0,
+      "status_label": "WhatsApp"
+    },
+    {
+      "id": "emp_15",
+      "name": "Ali Qasim",
+      "channel": "whatsapp",
+      "total_calls": null,
+      "incomplete_calls": 0,
+      "status_label": "WhatsApp"
+    }
+  ],
+  "weekly_history": [
+    {
+      "day_label": "Mon",
+      "scores": {
+        "emp_tl": 120,
+        "emp_01": 135,
+        "emp_02": 128,
+        "emp_03": 118,
+        "emp_04": 110,
+        "emp_05": 102,
+        "emp_06": 98,
+        "emp_07": 95,
+        "emp_08": 90,
+        "emp_09": 88,
+        "emp_10": 85,
+        "emp_11": 80,
+        "emp_12": 40
+      }
+    },
+    {
+      "day_label": "Tue",
+      "scores": {
+        "emp_tl": 142,
+        "emp_01": 130,
+        "emp_02": 145,
+        "emp_03": 138,
+        "emp_04": 125,
+        "emp_05": 112,
+        "emp_06": 105,
+        "emp_07": 100,
+        "emp_08": 96,
+        "emp_09": 92,
+        "emp_10": 89,
+        "emp_11": 84,
+        "emp_12": 35
+      }
+    },
+    {
+      "day_label": "Wed",
+      "scores": {
+        "emp_tl": 150,
+        "emp_01": 148,
+        "emp_02": 132,
+        "emp_03": 140,
+        "emp_04": 136,
+        "emp_05": 119,
+        "emp_06": 114,
+        "emp_07": 108,
+        "emp_08": 101,
+        "emp_09": 95,
+        "emp_10": 91,
+        "emp_11": 88,
+        "emp_12": 38
+      }
+    },
+    {
+      "day_label": "Thu",
+      "scores": {
+        "emp_tl": 131,
+        "emp_01": 139,
+        "emp_02": 141,
+        "emp_03": 135,
+        "emp_04": 137,
+        "emp_05": 110,
+        "emp_06": 107,
+        "emp_07": 102,
+        "emp_08": 99,
+        "emp_09": 94,
+        "emp_10": 90,
+        "emp_11": 87,
+        "emp_12": 30
+      }
+    },
+    {
+      "day_label": "Fri",
+      "scores": {
+        "emp_tl": 138,
+        "emp_01": 134,
+        "emp_02": 129,
+        "emp_03": 136,
+        "emp_04": 124,
+        "emp_05": 111,
+        "emp_06": 106,
+        "emp_07": 99,
+        "emp_08": 97,
+        "emp_09": 91,
+        "emp_10": 88,
+        "emp_11": 86,
+        "emp_12": 29
+      }
+    },
+    {
+      "day_label": "Sat",
+      "scores": {
+        "emp_tl": 140,
+        "emp_01": 132,
+        "emp_02": 135,
+        "emp_03": 129,
+        "emp_04": 121,
+        "emp_05": 108,
+        "emp_06": 103,
+        "emp_07": 97,
+        "emp_08": 94,
+        "emp_09": 90,
+        "emp_10": 86,
+        "emp_11": 82,
+        "emp_12": 28
+      }
+    },
+    {
+      "day_label": "Sun",
+      "scores": {
+        "emp_tl": 147,
+        "emp_01": 145,
+        "emp_02": 137,
+        "emp_03": 133,
+        "emp_04": 129,
+        "emp_05": 115,
+        "emp_06": 111,
+        "emp_07": 104,
+        "emp_08": 104,
+        "emp_09": 99,
+        "emp_10": 97,
+        "emp_11": 96,
+        "emp_12": 32
+      }
+    }
+  ]
+}
